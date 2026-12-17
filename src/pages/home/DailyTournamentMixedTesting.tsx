@@ -117,6 +117,73 @@ const TopupIcon = ({ className = "w-6 h-6" }: { className?: string }) => {
 
 const STATIC_DAILY_TOURNAMENTS = [
     {
+        tournament_id: "Cave Jump",
+        tournament_name: "Cave Jump",
+        tournament_game_image: "/assets/images/Cave Jump/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Falling Cube",
+        tournament_name: "Falling Cube",
+        tournament_game_image: "/assets/images/Falling Cube/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Fruit Samurai",
+        tournament_name: "Fruit Samurai",
+        tournament_game_image: "/assets/images/Fruit Samurai/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Fruit Slicer",
+        tournament_name: "Fruit Slicer",
+        tournament_game_image: "/assets/images/Fruit Slicer/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Head Shot",
+        tournament_name: "Head Shot",
+        tournament_game_image: "/assets/images/Head Shot/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Power Punch",
+        tournament_name: "Power Punch",
+        tournament_game_image: "/assets/images/Power Punch/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+
+    {
+        tournament_id: "Roll On",
+        tournament_name: "Roll On",
+        tournament_game_image: "/assets/images/Roll On/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+
+    {
+        tournament_id: "Space Shooter",
+        tournament_name: "Space Shooter",
+        tournament_game_image: "/assets/images/Space Shooter/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+
+    {
         tournament_id: "Number Snake",
         tournament_name: "Number Snake",
         tournament_game_image: "/assets/images/Number Snake/285-380.png",

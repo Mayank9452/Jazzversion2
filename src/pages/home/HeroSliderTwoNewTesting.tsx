@@ -65,7 +65,7 @@ const getGameImage = (gameName: string, defaultImage: string) => {
         name.includes("battle")
     ) {
         // return "/assets/images/pistol-bottle-640-360.png";
-        return "/assets/images/5fruit/Vip-tournament.png";
+        return "/assets/images/Air Warfare/VIP-Tournament.png";
     }
     return defaultImage;
 };
@@ -203,7 +203,7 @@ const HeroSliderTwoNewTesting: React.FC<HeroSliderTwoProps> = ({ heroGames, onCo
                                                         <div>
                                                             <div className={`text-xs font-bold leading-none tracking-[0.5px] ${isDark ? "text-slate-800 dark:text-white" : "text-slate-600"}`}>Prize Pool</div>
                                                             <div className={`text-sm font-bold mt-1 tracking-[0.5px] ${isDark ? "text-brand-gold-100 dark:text-brand-yellow-100" : "text-slate-800 font-extrabold"}`}>
-                                                                {(!game?.fee_reward_type || game?.fee_reward_type === "1") && `${Number(game?.fee_prize_1).toLocaleString()} Coins`}
+                                                                {(!game?.fee_reward_type || game?.fee_reward_type === "1") && `10000 Coins`}
                                                                 {game?.fee_reward_type === "2" && `${game?.fee_prize_1} GB Data`}
                                                                 {game?.fee_reward_type === "3" && `Rs ${game?.fee_prize_1}`}
                                                             </div>

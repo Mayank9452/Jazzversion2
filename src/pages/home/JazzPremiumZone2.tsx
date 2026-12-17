@@ -22,6 +22,62 @@ export interface PremiumGameItem {
 // ─── Static internal list of N Jazz Premium Zone games ───
 export const JAZZ_PREMIUM_GAMES: PremiumGameItem[] = [
     {
+        id: "Cave Jump",
+        title: "Cave Jump",
+        image: "/assets/images/Cave Jump/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Falling Cube",
+        title: "Falling Cube",
+        image: "/assets/images/Falling Cube/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Fruit Samurai",
+        title: "Fruit Samurai",
+        image: "/assets/images/Fruit Samurai/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Fruit Slicer",
+        title: "Fruit Slicer",
+        image: "/assets/images/Fruit Slicer/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Head Shot",
+        title: "Head Shot",
+        image: "/assets/images/Head Shot/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Power Punch",
+        title: "Power Punch",
+        image: "/assets/images/Power Punch/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Roll On",
+        title: "Roll On",
+        image: "/assets/images/Roll On/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Space Shooter",
+        title: "Space Shooter",
+        image: "/assets/images/Space Shooter/Hero-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
         id: "Number Snake",
         title: "Number Snake",
         image: "/assets/images/Number Snake/Hero-Tournament.png",

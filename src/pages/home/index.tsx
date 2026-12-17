@@ -294,6 +294,14 @@ const categories = [
   { id: "sports", label: "Cube Dash", image: "/assets/images/Cube Dash/Square.jpg" },
   { id: "moba", label: "Number Snake", image: "/assets/images/Number Snake/Square.jpg" },
   { id: "racing", label: "Leaves Boy", image: "/assets/images/Leaves Boy/Square.jpg" },
+  { id: "sports", label: "Sports", image: "/assets/images/Cave Jump/Square.jpg" },
+  { id: "puzzle", label: "Puzzle", image: "/assets/images/Falling Cube/Square.jpg" },
+  { id: "all", label: "Puzzle", image: "/assets/images/Fruit Samurai/Square.jpg" },
+  { id: "action", label: "Snake Color Break", image: "/assets/images/Fruit Slicer/Square.jpg" },
+  { id: "moba", label: "Air Warfare", image: "/assets/images/Head Shot/Square.jpg" },
+  { id: "racing", label: "2 cars", image: "/assets/images/Power Punch/Square.jpg" },
+  { id: "puzzle", label: "Jago", image: "/assets/images/Roll On/Square.jpg" },
+  { id: "sports", label: "Gogi Adventure", image: "/assets/images/Space Shooter/Square.jpg" },
 ];
 
 const trendingCategories = [
@@ -1079,18 +1087,18 @@ const Home = () => {
     });
 
     // 7. Daily Login Bonus Banner
-    sections.push({
-      id: "dailybonus",
-      element: (
-        <Section key="dailybonus">
-          <SectionHeader
-            title="Daily Login Rewards"
-            icon={<Gift size={15} className="text-brand-gold-100 dark:text-brand-yellow-100 fill-brand-gold-100/10 dark:fill-brand-yellow-100/10" />}
-          />
-          <DailyLoginBannerCard onClick={() => setShowDailyLoginPopup(true)} />
-        </Section>
-      )
-    });
+    // sections.push({
+    //   id: "dailybonus",
+    //   element: (
+    //     <Section key="dailybonus">
+    //       <SectionHeader
+    //         title="Daily Login Rewards"
+    //         icon={<Gift size={15} className="text-brand-gold-100 dark:text-brand-yellow-100 fill-brand-gold-100/10 dark:fill-brand-yellow-100/10" />}
+    //       />
+    //       <DailyLoginBannerCard onClick={() => setShowDailyLoginPopup(true)} />
+    //     </Section>
+    //   )
+    // });
 
     return sections;
   }, [dailyTournaments]);
@@ -1140,6 +1148,7 @@ const Home = () => {
                 }
               />
               <HeroSliderTwoNewTesting2
+                heroGames={heroGames}
                 onCountdownChange={setVipCountdown}
               />
             </Section>

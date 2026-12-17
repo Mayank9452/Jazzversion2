@@ -56,7 +56,7 @@ const getGameImage = (gameName: string, defaultImage: string) => {
         name.includes("bottle") ||
         name.includes("battle")
     ) {
-        return "/assets/images/5fruit/Hero-tournament.png";
+        return "/assets/images/Swing Robber/Hero-Tournament.png";
     }
     return defaultImage;
 };
@@ -194,7 +194,7 @@ const JazzPremiumZone: React.FC<JazzPremiumZoneProps> = ({ heroGames, onCountdow
                                                     <div>
                                                         <div className={`text-[12px] font-bold leading-none tracking-[0.5px] ${isDark ? "text-slate-800 dark:text-white" : "text-slate-600"}`}>Prize Pool</div>
                                                         <div className={`text-sm font-black mt-1 tracking-[0.5px] ${isDark ? "text-brand-gold-100 dark:text-brand-yellow-100" : "text-slate-800 font-extrabold"}`}>
-                                                            {(!game?.fee_reward_type || game?.fee_reward_type === "1") && `${Number(game?.fee_prize_1).toLocaleString()} Coins`}
+                                                            {(!game?.fee_reward_type || game?.fee_reward_type === "1") && `1000 Coins`}
                                                             {game?.fee_reward_type === "2" && `${game?.fee_prize_1} GB Data`}
                                                             {game?.fee_reward_type === "3" && `Rs ${game?.fee_prize_1}`}
                                                         </div>
