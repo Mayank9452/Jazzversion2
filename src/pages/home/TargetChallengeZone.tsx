@@ -120,6 +120,34 @@ const TopupIcon = ({ className = "w-6 h-6" }: { className?: string }) => {
 
 const targetGames: TargetGame[] = [
     {
+        id: "19",
+        name: "2Cars Adventures",
+        image: "/assets/images/2Cars Adventures/285-380.png",
+        target: "40000",
+        prize: "100000 Coins",
+    },
+    {
+        id: "14",
+        name: "Barbarian",
+        image: "/assets/images/Barbarian/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Giftkarte",
+    },
+    {
+        id: "15",
+        name: "Samurai Panda",
+        image: "/assets/images/Samurai Panda/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
+        id: "9",
+        name: "Jago",
+        image: "/assets/images/Jago/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
         id: "1",
         name: "5 Fruit",
         image: "/assets/images/5fruit/285-380-1.png",
@@ -176,13 +204,6 @@ const targetGames: TargetGame[] = [
         prize: "Rs 100000 Giftkarte",
     },
     {
-        id: "9",
-        name: "Jago",
-        image: "/assets/images/Jago/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
-    },
-    {
         id: "10",
         name: "Gogi Adventure",
         image: "/assets/images/Gogi Adventure/285-380.png",
@@ -211,20 +232,6 @@ const targetGames: TargetGame[] = [
         prize: "100000 Coins",
     },
     {
-        id: "14",
-        name: "Barbarian",
-        image: "/assets/images/Barbarian/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Giftkarte",
-    },
-    {
-        id: "15",
-        name: "Samurai Panda",
-        image: "/assets/images/Samurai Panda/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
-    },
-    {
         id: "16",
         name: "Swing Robber",
         image: "/assets/images/Swing Robber/285-380.png",
@@ -244,13 +251,6 @@ const targetGames: TargetGame[] = [
         image: "/assets/images/Box Tower/285-380.png",
         target: "40000",
         prize: "Rs 100000 Topup",
-    },
-    {
-        id: "19",
-        name: "2Cars Adventures",
-        image: "/assets/images/2Cars Adventures/285-380.png",
-        target: "40000",
-        prize: "100000 Coins",
     },
     {
         id: "20",

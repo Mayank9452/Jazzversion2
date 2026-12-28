@@ -22,6 +22,34 @@ export interface GameBannerItem {
 // ─── Default internal list of N game banners (independent of heroGames prop) ───
 export const HERO_SLIDER_GAMES: GameBannerItem[] = [
     {
+        id: "2Cars Adventures",
+        title: "2Cars Adventures",
+        image: "/assets/images/2Cars Adventures/VIP-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Barbarian",
+        title: "Barbarian",
+        image: "/assets/images/Barbarian/VIP-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Samurai Panda",
+        title: "Samurai Panda",
+        image: "/assets/images/Samurai Panda/Vip-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
+        id: "Jago",
+        title: "Jago",
+        image: "/assets/images/Jago/Vip-Tournament.png",
+        prizePool: "10,000 Coins",
+        rank: "4",
+    },
+    {
         id: "Cave Jump",
         title: "Cave Jump",
         image: "/assets/images/Cave Jump/VIP-Tournament.png",
@@ -141,13 +169,6 @@ export const HERO_SLIDER_GAMES: GameBannerItem[] = [
         rank: "4",
     },
     {
-        id: "2Cars Adventures",
-        title: "2Cars Adventures",
-        image: "/assets/images/2Cars Adventures/VIP-Tournament.png",
-        prizePool: "10,000 Coins",
-        rank: "4",
-    },
-    {
         id: "Tiny Defender",
         title: "Tiny Defender",
         image: "/assets/images/Tiny Defender/VIP-tournament.png",
@@ -176,20 +197,6 @@ export const HERO_SLIDER_GAMES: GameBannerItem[] = [
         rank: "4",
     },
     {
-        id: "Barbarian",
-        title: "Barbarian",
-        image: "/assets/images/Barbarian/VIP-Tournament.png",
-        prizePool: "10,000 Coins",
-        rank: "4",
-    },
-    {
-        id: "Samurai Panda",
-        title: "Samurai Panda",
-        image: "/assets/images/Samurai Panda/Vip-Tournament.png",
-        prizePool: "10,000 Coins",
-        rank: "4",
-    },
-    {
         id: "Traffic",
         title: "Traffic",
         image: "/assets/images/Traffic/VIP-Tournament.png",
@@ -207,13 +214,6 @@ export const HERO_SLIDER_GAMES: GameBannerItem[] = [
         id: "hero-9",
         title: "NinjaDragon",
         image: "/assets/images/NinjaDragon/VIP-Tournament.png",
-        prizePool: "10,000 Coins",
-        rank: "4",
-    },
-    {
-        id: "hero-8",
-        title: "Jago",
-        image: "/assets/images/Jago/Vip-Tournament.png",
         prizePool: "10,000 Coins",
         rank: "4",
     },

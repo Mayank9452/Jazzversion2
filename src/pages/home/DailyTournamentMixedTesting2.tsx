@@ -137,6 +137,34 @@ const TopupIcon = ({ className = "w-6 h-6" }: { className?: string }) => {
 
 const THREE_TOURNAMENT_BANNERS = [
     {
+        id: "2Cars Adventure",
+        image: "/assets/images/2Cars Adventures/285-380-2.png",
+        name: "2Cars Adventure",
+        rewardType: 0,
+        prize: "10,000",
+    },
+    {
+        id: "Barbarian",
+        image: "/assets/images/Barbarian/285-380-2.png",
+        name: "Barbarian",
+        rewardType: 0,
+        prize: "10,000",
+    },
+    {
+        id: "Samurai Panda",
+        image: "/assets/images/Samurai Panda/285-380-2.png",
+        name: "Samurai Panda",
+        rewardType: 0,
+        prize: "10,000",
+    },
+    {
+        id: "Jago",
+        image: "/assets/images/Jago/285-380-2.png",
+        name: "Jago",
+        rewardType: 0,
+        prize: "10,000",
+    },
+    {
         id: "Cave Jump",
         image: "/assets/images/Cave Jump/285-380-2.png",
         name: "Cave Jump",
@@ -256,13 +284,6 @@ const THREE_TOURNAMENT_BANNERS = [
         prize: "10,000",
     },
     {
-        id: "2Cars Adventure",
-        image: "/assets/images/2Cars Adventures/285-380-2.png",
-        name: "2Cars Adventure",
-        rewardType: 0,
-        prize: "10,000",
-    },
-    {
         id: "Tiny Defender",
         image: "/assets/images/Tiny Defender/285-380-2.png",
         name: "Tiny Defender",
@@ -291,20 +312,6 @@ const THREE_TOURNAMENT_BANNERS = [
     //     prize: "10,000",
     // },
     {
-        id: "Barbarian",
-        image: "/assets/images/Barbarian/285-380-2.png",
-        name: "Barbarian",
-        rewardType: 0,
-        prize: "10,000",
-    },
-    {
-        id: "Samurai Panda",
-        image: "/assets/images/Samurai Panda/285-380-2.png",
-        name: "Samurai Panda",
-        rewardType: 0,
-        prize: "10,000",
-    },
-    {
         id: "Traffic",
         image: "/assets/images/Traffic/285-380-2.png",
         name: "Traffic",
@@ -322,13 +329,6 @@ const THREE_TOURNAMENT_BANNERS = [
         id: "NinjaDragon",
         image: "/assets/images/NinjaDragon/285-380-2.png",
         name: "NinjaDragon",
-        rewardType: 0,
-        prize: "10,000",
-    },
-    {
-        id: "Jago",
-        image: "/assets/images/Jago/285-380-2.png",
-        name: "Jago",
         rewardType: 0,
         prize: "10,000",
     },

@@ -254,23 +254,24 @@ const LoadingSkeleton: React.FC = () => (
 /* ─── Category Navigation ────────────────────────────────────────────────── */
 
 const categories = [
+  { id: "racing", label: "2Cars Adventure", image: "/assets/images/2Cars Adventures/Square.jpg" },
+  { id: "moba", label: "Barbarian", image: "/assets/images/Barbarian/Square.jpg" },
+  { id: "sports", label: "Samurai Panda", image: "/assets/images/Samurai Panda/Square.jpg" },
+  { id: "puzzle", label: "Jago", image: "/assets/images/Jago/Square.jpg" },
   { id: "all", label: "Friends Cricket", image: "/assets/images/5fruit/square.jpg" },
   { id: "action", label: "Zombie Uprising", image: "/assets/images/Color Up/square.jpg" },
   { id: "moba", label: "Tropical Slicer", image: "/assets/images/Pistol Bottles/square.jpg" },
-  { id: "racing", label: "Road Racer", image: "/assets/images/smartsurfer/SquareWithoutTitle.webp" },
   { id: "sports", label: "Sports", image: "/assets/images/smartsurfer/SquareWithTitle.webp" },
   { id: "puzzle", label: "Puzzle", image: "/assets/images/aliengalaxywar/SquareWithTitle.png" },
   { id: "all", label: "Puzzle", image: "/assets/images/aliengalaxywar/SquareWithoutTitle.png" },
   { id: "action", label: "Snake Color Break", image: "/assets/images/SnakeColorBreak/Square.jpg" },
   { id: "moba", label: "Air Warfare", image: "/assets/images/Air Warfare/Square.jpg" },
   { id: "racing", label: "2 cars", image: "/assets/images/2cars/Square.jpg" },
-  { id: "puzzle", label: "Jago", image: "/assets/images/Jago/Square.jpg" },
+
   { id: "sports", label: "Gogi Adventure", image: "/assets/images/Gogi Adventure/Square.jpg" },
   { id: "all", label: "Ninja Dragon", image: "/assets/images/NinjaDragon/Square.jpg" },
   { id: "action", label: "Knife Ninja", image: "/assets/images/KnifeNinja/Square.jpg" },
-  { id: "moba", label: "Barbarian", image: "/assets/images/Barbarian/Square.jpg" },
   { id: "racing", label: "Traffic", image: "/assets/images/Traffic/Square.jpg" },
-  { id: "sports", label: "Samurai Panda", image: "/assets/images/Samurai Panda/Square.jpg" },
   { id: "moba", label: "Barbarian", image: "/assets/images/Barbarian/Square.jpg" },
   { id: "racing", label: "Traffic", image: "/assets/images/Traffic/Square.jpg" },
   { id: "sports", label: "Samurai Panda", image: "/assets/images/Samurai Panda/Square.jpg" },
@@ -284,7 +285,6 @@ const categories = [
   { id: "racing", label: "Chase Racing", image: "/assets/images/Chase Racing/Square.jpg" },
   { id: "sports", label: "Box Tower", image: "/assets/images/Box Tower/Square.jpg" },
   { id: "moba", label: "Tiny Defender", image: "/assets/images/Tiny Defender/Square.jpg" },
-  { id: "racing", label: "2Cars Adventure", image: "/assets/images/2Cars Adventures/Square.jpg" },
   { id: "puzzle", label: "Tropical Slasher", image: "/assets/images/Tropical Slasher/Square.jpg" },
   { id: "sports", label: "TurnOn", image: "/assets/images/TurnOn/Square.jpg" },
   { id: "all", label: "Halloween Bubble", image: "/assets/images/Halloween Bubble/Square.jpg" },
@@ -1197,30 +1197,30 @@ const Home = () => {
       />
 
       {/* 1st: Popup Banner */}
-      {showPopupBanner && (
+      {/* {showPopupBanner && (
         <PopupBannerUpdated
           onClose={() => {
             setShowPopupBanner(false);
             setShowSpinWheelPopup(true);
           }}
         />
-      )}
+      )} */}
 
       {/* 2nd: Redeem Spin Wheel Popup */}
-      <PopupSpinWheel
+      {/* <PopupSpinWheel
         isShow={showSpinWheelPopup}
         onClose={() => {
           setShowSpinWheelPopup(false);
           setShowLowBalancePopup(true);
           sessionStorage.setItem("hasShownWelcomePopups", "true");
         }}
-      />
+      /> */}
 
       {/* 3rd: Low Balance Popup */}
-      <LowBalancePopup
+      {/* <LowBalancePopup
         visible={showLowBalancePopup}
         onClose={() => setShowLowBalancePopup(false)}
-      />
+      /> */}
     </>
   );
 };
