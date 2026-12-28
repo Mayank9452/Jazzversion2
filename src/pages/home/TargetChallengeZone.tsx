@@ -363,6 +363,7 @@ const targetGames: TargetGame[] = [
         image: "/assets/images/Space Shooter/285-380.png",
         target: "40000",
         prize: "Rs 100000 Topup",
+
     },
 ]
 
