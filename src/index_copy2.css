@@ -1242,9 +1242,9 @@ html {
     }
 }
 
-/* .animate-slide-right {
+.animate-slide-right {
     animation: slide-right 8s linear infinite;
-} */
+}
 
 .animate-slide-right:hover {
     animation-play-state: paused;
