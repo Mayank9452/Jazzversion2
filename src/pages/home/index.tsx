@@ -327,7 +327,7 @@ const CategoryNavigation = ({ categoriesList = categories }: { categoriesList?: 
     <div className="relative overflow-hidden py-1">
       <div
         className="flex gap-1 w-max px-2 animate-slide-right hover:[animation-play-state:paused] will-change-transform"
-        style={{ animationDuration: "15s" }}
+      // style={{ animationDuration: "15s" }}
       >
         {[...categoriesList, ...categoriesList, ...categoriesList].map((cat, index) => {
           const isActive = activeCategory === cat.id;
@@ -367,50 +367,52 @@ const CategoryNavigation = ({ categoriesList = categories }: { categoriesList?: 
   );
 };
 
-const CategoryNavigationTesting = ({ categoriesList = categories }: { categoriesList?: typeof categories }) => {
+const CategoryNavigationTesting = ({
+  categoriesList = categories,
+}: {
+  categoriesList?: typeof categories;
+}) => {
   const navigate = useNavigate();
 
   const handleCategoryClick = (catId: string, label: string) => {
-    navigate("/tournamentPageStatic", { state: { fromUpcoming: true } });
+    navigate("/tournamentPageStatic", {
+      state: { fromUpcoming: true },
+    });
   };
 
   return (
     <div className="relative overflow-hidden py-2">
       <div
-        className="flex gap-3 w-max px-2 animate-slide-right hover:[animation-play-state:paused] will-change-transform"
-        style={{ animationDuration: "150s" }}
+        className="
+          flex gap-3 w-full px-2
+          overflow-x-auto overflow-y-hidden
+          whitespace-nowrap scroll-smooth
+          cursor-grab active:cursor-grabbing
+          select-none
+          touch-pan-x
+          [scrollbar-width:none]
+          [&::-webkit-scrollbar]:hidden
+        "
       >
-        {[...categoriesList, ...categoriesList, ...categoriesList].map((cat, index) => {
-          const imageUrl = cat.image;
-
-          return (
-            <div
-              key={`${cat.id}-${index}`}
-              onClick={() => handleCategoryClick(cat.id, cat.label)}
-              className="flex flex-col items-center cursor-pointer group transition-transform duration-300 active:scale-95 "
+        {categoriesList.map((cat) => (
+          <div
+            key={cat.id}
+            onClick={() => handleCategoryClick(cat.id, cat.label)}
+            className="flex flex-col items-center shrink-0 cursor-pointer group transition-transform duration-300 active:scale-95"
+          >
+            <div className="w-[110px] h-[110px] rounded-[2rem] p-1 flex items-center justify-center border-2 border-brand-yellow-100 bg-white/60 dark:bg-white/[0.02] backdrop-blur-[8px] transition-all duration-300 shadow-[0_4px_16px_rgba(255,202,32,0.15)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.25)] overflow-hidden group-hover:border-brand-yellow-100 group-hover:shadow-[0_6px_20px_rgba(255,202,32,0.25)]"
             >
-              {/* Premium Image Card Container */}
-              <div
-                className="w-[110px] h-[110px] rounded-[2rem] p-1 flex items-center justify-center border-2 border-brand-yellow-100 bg-white/60 dark:bg-white/[0.02] backdrop-blur-[8px] transition-all duration-300 shadow-[0_4px_16px_rgba(255,202,32,0.15)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.25)] overflow-hidden group-hover:border-brand-yellow-100 group-hover:shadow-[0_6px_20px_rgba(255,202,32,0.25)]"
-              >
-                <img
-                  src={imageUrl}
-                  alt={cat.label}
-                  loading="eager"
-                  decoding="async"
-                  className="w-full h-full object-cover rounded-[1.75rem] transition-transform duration-500 group-hover:scale-110"
-                />
-              </div>
-
-              {/* Game Title Label */}
-              {/* <span
-                className="text-[10px] font-black uppercase tracking-wider transition-colors duration-300 mt-2 text-slate-700 dark:text-slate-300 group-hover:text-brand-gold-100 dark:group-hover:text-brand-yellow-100 text-start max-w-[95px] truncate"
-              >
-                {cat.label}
-              </span> */}
+              <img
+                src={cat.image}
+                alt={cat.label}
+                loading="eager"
+                decoding="async"
+                draggable={false}
+                className="w-full h-full object-cover rounded-[1.75rem] transition-transform duration-500 group-hover:scale-110"
+              />
             </div>
-          );
-        })}
+          </div>
+        ))}
       </div>
     </div>
   );
