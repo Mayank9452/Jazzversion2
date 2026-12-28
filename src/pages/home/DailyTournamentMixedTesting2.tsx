@@ -475,7 +475,7 @@ const DailyTournamentMixedTesting2: React.FC<DailyTournament> = ({
                             centeredSlides={false}
                             slidesPerView={2}
                             spaceBetween={15}
-                            autoplay={{ delay: 3000, disableOnInteraction: false }}
+                            // autoplay={{ delay: 3000, disableOnInteraction: false }}
                             modules={[Pagination, Navigation, Autoplay]}
                             className="tiny-slider-one flex justify-center items-center overflow-visible"
                         >

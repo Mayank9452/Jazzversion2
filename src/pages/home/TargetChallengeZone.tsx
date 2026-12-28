@@ -392,10 +392,10 @@ export const TargetChallengeZone: React.FC = () => {
                     loop={true}
                     slidesPerView={2.2}
                     spaceBetween={3}
-                    autoplay={{
-                        delay: 3000,
-                        disableOnInteraction: false,
-                    }}
+                    // autoplay={{
+                    //     delay: 3000,
+                    //     disableOnInteraction: false,
+                    // }}
                     coverflowEffect={{
                         rotate: 0,       // Angle of rotation for side slides
                         stretch: -10,     // Overlap of cards (negative pulls them closer)

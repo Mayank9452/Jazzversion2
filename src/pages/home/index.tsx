@@ -273,10 +273,8 @@ const categories = [
   { id: "action", label: "Knife Ninja", image: "/assets/images/KnifeNinja/Square.jpg" },
   { id: "racing", label: "Traffic", image: "/assets/images/Traffic/Square.jpg" },
   { id: "moba", label: "Barbarian", image: "/assets/images/Barbarian/Square.jpg" },
-  { id: "racing", label: "Traffic", image: "/assets/images/Traffic/Square.jpg" },
   { id: "sports", label: "Samurai Panda", image: "/assets/images/Samurai Panda/Square.jpg" },
   { id: "moba", label: "Barbarian", image: "/assets/images/Barbarian/Square.jpg" },
-  { id: "racing", label: "Traffic", image: "/assets/images/Traffic/Square.jpg" },
   { id: "sports", label: "Samurai Panda", image: "/assets/images/Samurai Panda/Square.jpg" },
   { id: "moba", label: "Swing Robber", image: "/assets/images/Swing Robber/Square.jpg" },
   { id: "racing", label: "Chase Racing", image: "/assets/images/Chase Racing/Square.jpg" },
@@ -380,7 +378,7 @@ const CategoryNavigationTesting = ({ categoriesList = categories }: { categories
     <div className="relative overflow-hidden py-2">
       <div
         className="flex gap-3 w-max px-2 animate-slide-right hover:[animation-play-state:paused] will-change-transform"
-        style={{ animationDuration: "60s" }}
+        style={{ animationDuration: "150s" }}
       >
         {[...categoriesList, ...categoriesList, ...categoriesList].map((cat, index) => {
           const imageUrl = cat.image;
