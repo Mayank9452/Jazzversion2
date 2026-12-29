@@ -204,25 +204,34 @@ const Section: React.FC<{ children: React.ReactNode; className?: string }> = ({
 const SpinWinBanner: React.FC = () => {
   const navigate = useNavigate();
 
+  const banners = [
+    "/assets/images/img/1.jpeg",
+    "/assets/images/img/2.jpeg",
+    "/assets/images/img/3.jpeg",
+    "/assets/images/img/4.jpeg",
+  ];
+
+  const randomBanner = banners[Math.floor(Math.random() * banners.length)];
+
   return (
     <div
       onClick={() => navigate("/spinandwin")}
       className="w-full rounded-2xl overflow-hidden
-               shadow-sm transition-all duration-300
-               active:scale-95 hover:border-primary/40 px-1"
+                 shadow-sm transition-all duration-300
+                 active:scale-95 hover:border-primary/40 px-1 cursor-pointer"
     >
       <div className="relative">
         <img
-          src="/assets/images/img/spinbanner.jpg"
+          src={randomBanner}
           alt="Spin and Win"
           loading="eager"
           decoding="async"
-          className="w-full h-full rounded-lg transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full rounded-lg transition-transform duration-500"
         />
       </div>
     </div>
   );
-}
+};
 
 /* ─── Loading skeleton ────────────────────────────────────────────────────── */
 
