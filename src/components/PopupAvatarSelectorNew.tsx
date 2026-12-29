@@ -39,18 +39,17 @@ const avatarCosts: Record<string, number> = {
     "20.png": 0,
     "21.png": 0,
     "22.png": 0,
-    // "23.png": 300,
-    // "24.png": 200,
-    // "25.png": 150,
-    // "26.png": 120,
-    // "27.png": 0,
-    // "28.png": 130,
-    // "29.png": 200,
-    // "30.png": 160,
-    // "31.png": 0,
-    // "32.png": 250,
-    // "33.png": 120,
-    // "34.png": 150
+    "23.png": 0,
+    "24.png": 0,
+    "25.png": 0,
+    "26.png": 0,
+    "27.png": 0,
+    "28.png": 0,
+    "29.png": 0,
+    "30.png": 0,
+    "31.png": 0,
+    "32.png": 0,
+    "33.png": 0,
 };
 
 const PopupAvatarSelectorNew: React.FC<PopupAvatarSelectorProps> = ({
@@ -67,7 +66,7 @@ const PopupAvatarSelectorNew: React.FC<PopupAvatarSelectorProps> = ({
     const [showLowBalance, setShowLowBalance] = useState(false);
     const [requiredCoins, setRequiredCoins] = useState(0);
     const avatars: string[] = Array.from(
-        { length: 17 },
+        { length: 33 },
         (_, i) => `${i + 1}.png`
     );
 
@@ -122,7 +121,7 @@ const PopupAvatarSelectorNew: React.FC<PopupAvatarSelectorProps> = ({
                                 </div>
 
                                 {/* Avatar Grid - 3 Columns */}
-                                <div className="grid grid-cols-3 gap-x-3 gap-y-4 max-h-[300px] overflow-y-auto pr-1 custom-scrollbar bg-white/5 p-3 rounded-2xl">
+                                <div className="grid grid-cols-3 gap-x-3 gap-y-4 max-h-[380px] overflow-y-auto pr-1 custom-scrollbar bg-white/5 p-3 rounded-2xl">
                                     {avatars.map((avatar) => {
                                         const cost = avatarCosts[avatar] || 0;
                                         const isAffordable = userCoins >= cost;
@@ -139,7 +138,7 @@ const PopupAvatarSelectorNew: React.FC<PopupAvatarSelectorProps> = ({
                                                             setShowLowBalance(true);
                                                         }
                                                     }}
-                                                    className={`relative aspect-square w-full rounded-[2rem] bg-white/10 border transition-all duration-200 active:scale-95 flex items-center justify-center ${isSelected
+                                                    className={`relative aspect-square w-full rounded-[2rem] border transition-all duration-200 active:scale-95 flex items-center justify-center ${isSelected
                                                         ? "ring-2 ring-brand-yellow-100 ring-offset-2 ring-offset-[#111] border-transparent scale-105"
                                                         : isAffordable
                                                             ? "ring-0 border-white/10 hover:border-white/20 hover:bg-white/15"
