@@ -117,6 +117,38 @@ const TopupIcon = ({ className = "w-6 h-6" }: { className?: string }) => {
 
 const STATIC_DAILY_TOURNAMENTS = [
     {
+        tournament_id: "Jago",
+        tournament_name: "Jago",
+        tournament_game_image: "/assets/images/Jago/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "NinjaDragon",
+        tournament_name: "NinjaDragon",
+        tournament_game_image: "/assets/images/NinjaDragon/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Fruit Slicer",
+        tournament_name: "Fruit Slicer",
+        tournament_game_image: "/assets/images/Fruit Slicer/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
+        tournament_id: "Roll On",
+        tournament_name: "Roll On",
+        tournament_game_image: "/assets/images/Roll On/285-380.png",
+        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
+        fee_prize_1: "10,000",
+        reward_type: 0
+    },
+    {
         tournament_id: "2Cars Adventure",
         tournament_name: "2Cars Adventure",
         tournament_game_image: "/assets/images/2Cars Adventures/285-380.png",
@@ -136,14 +168,6 @@ const STATIC_DAILY_TOURNAMENTS = [
         tournament_id: "Samurai Panda",
         tournament_name: "Samurai Panda",
         tournament_game_image: "/assets/images/Samurai Panda/285-380.png",
-        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
-        fee_prize_1: "10,000",
-        reward_type: 0
-    },
-    {
-        tournament_id: "Jago",
-        tournament_name: "Jago",
-        tournament_game_image: "/assets/images/Jago/285-380.png",
         tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
         fee_prize_1: "10,000",
         reward_type: 0
@@ -173,14 +197,6 @@ const STATIC_DAILY_TOURNAMENTS = [
         reward_type: 0
     },
     {
-        tournament_id: "Fruit Slicer",
-        tournament_name: "Fruit Slicer",
-        tournament_game_image: "/assets/images/Fruit Slicer/285-380.png",
-        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
-        fee_prize_1: "10,000",
-        reward_type: 0
-    },
-    {
         tournament_id: "Head Shot",
         tournament_name: "Head Shot",
         tournament_game_image: "/assets/images/Head Shot/285-380.png",
@@ -192,15 +208,6 @@ const STATIC_DAILY_TOURNAMENTS = [
         tournament_id: "Power Punch",
         tournament_name: "Power Punch",
         tournament_game_image: "/assets/images/Power Punch/285-380.png",
-        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
-        fee_prize_1: "10,000",
-        reward_type: 0
-    },
-
-    {
-        tournament_id: "Roll On",
-        tournament_name: "Roll On",
-        tournament_game_image: "/assets/images/Roll On/285-380.png",
         tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
         fee_prize_1: "10,000",
         reward_type: 0
@@ -339,14 +346,6 @@ const STATIC_DAILY_TOURNAMENTS = [
         tournament_id: "KnifeNinja",
         tournament_name: "KnifeNinja",
         tournament_game_image: "/assets/images/KnifeNinja/285-380.png",
-        tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
-        fee_prize_1: "10,000",
-        reward_type: 0
-    },
-    {
-        tournament_id: "NinjaDragon",
-        tournament_name: "NinjaDragon",
-        tournament_game_image: "/assets/images/NinjaDragon/285-380.png",
         tournament_end: new Date(Date.now() + 1 * 24 * 60 * 60 * 1000).toISOString(),
         fee_prize_1: "10,000",
         reward_type: 0

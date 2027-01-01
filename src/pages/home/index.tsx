@@ -205,10 +205,8 @@ const SpinWinBanner: React.FC = () => {
   const navigate = useNavigate();
 
   const banners = [
-    "/assets/images/img/1.jpeg",
-    "/assets/images/img/2.jpeg",
-    "/assets/images/img/3.jpeg",
-    "/assets/images/img/4.jpeg",
+    "/assets/images/img/spin_banner1.jpeg",
+    "/assets/images/img/spin_banner2.jpeg",
   ];
 
   const randomBanner = banners[Math.floor(Math.random() * banners.length)];

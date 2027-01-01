@@ -66,7 +66,7 @@ const PopupAvatarSelectorNew: React.FC<PopupAvatarSelectorProps> = ({
     const [showLowBalance, setShowLowBalance] = useState(false);
     const [requiredCoins, setRequiredCoins] = useState(0);
     const avatars: string[] = Array.from(
-        { length: 33 },
+        { length: 31 },
         (_, i) => `${i + 1}.png`
     );
 

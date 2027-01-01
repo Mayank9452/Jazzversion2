@@ -120,6 +120,34 @@ const TopupIcon = ({ className = "w-6 h-6" }: { className?: string }) => {
 
 const targetGames: TargetGame[] = [
     {
+        id: "9",
+        name: "Jago",
+        image: "/assets/images/Jago/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
+        id: "12",
+        name: "NinjaDragon",
+        image: "/assets/images/NinjaDragon/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
+        id: "27",
+        name: "Fruit Slicer",
+        image: "/assets/images/Fruit Slicer/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
+        id: "27",
+        name: "Roll On",
+        image: "/assets/images/Roll On/285-380.png",
+        target: "40000",
+        prize: "Rs 100000 Topup",
+    },
+    {
         id: "19",
         name: "2Cars Adventures",
         image: "/assets/images/2Cars Adventures/285-380.png",
@@ -137,13 +165,6 @@ const targetGames: TargetGame[] = [
         id: "15",
         name: "Samurai Panda",
         image: "/assets/images/Samurai Panda/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
-    },
-    {
-        id: "9",
-        name: "Jago",
-        image: "/assets/images/Jago/285-380.png",
         target: "40000",
         prize: "Rs 100000 Topup",
     },
@@ -216,13 +237,6 @@ const targetGames: TargetGame[] = [
         image: "/assets/images/KnifeNinja/285-380.png",
         target: "40000",
         prize: "Rs 100000 Giftkarte",
-    },
-    {
-        id: "12",
-        name: "NinjaDragon",
-        image: "/assets/images/NinjaDragon/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
     },
     {
         id: "13",
@@ -331,13 +345,6 @@ const targetGames: TargetGame[] = [
     },
     {
         id: "27",
-        name: "Fruit Slicer",
-        image: "/assets/images/Fruit Slicer/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
-    },
-    {
-        id: "27",
         name: "Head Shot",
         image: "/assets/images/Head Shot/285-380.png",
         target: "40000",
@@ -347,13 +354,6 @@ const targetGames: TargetGame[] = [
         id: "27",
         name: "Power Punch",
         image: "/assets/images/Power Punch/285-380.png",
-        target: "40000",
-        prize: "Rs 100000 Topup",
-    },
-    {
-        id: "27",
-        name: "Roll On",
-        image: "/assets/images/Roll On/285-380.png",
         target: "40000",
         prize: "Rs 100000 Topup",
     },
